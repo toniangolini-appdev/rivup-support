@@ -16,6 +16,6 @@ Your data is stored locally on your device.
 
 For support or questions please contact:
 
-DEINE EMAIL
+...
 
 © 2026 Toni Angolini
