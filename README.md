@@ -1,21 +1,33 @@
 # RivUp Support
 
-Welcome to the official support page for RivUp.
+Willkommen auf der offiziellen Support-Seite von RivUp.
 
-RivUp helps you organize your learning content and improve your knowledge with flashcards, questions and training sessions.
+RivUp ist dein persönlicher Lernbegleiter zum Erstellen, Organisieren und Wiederholen deiner eigenen Lerninhalte.
 
-Features:
-- Create your own learning modules
-- Create flashcards
-- Add questions and answers
-- Add images to your learning content
-- Set learning reminders
-- Keep your content organized
+Egal ob Schule, Studium, Ausbildung oder persönliche Weiterbildung – RivUp hilft dir dabei, dein Wissen strukturiert aufzubauen.
 
-Your data is stored locally on your device.
+## Funktionen
 
-For support or questions please contact:
+- Eigene Lernmodule erstellen
+- Karteikarten mit Notizen anlegen
+- Fragen und Antworten erstellen
+- Bilder zu Lerninhalten hinzufügen
+- Wissen mit Trainingseinheiten wiederholen
+- Regelmäßige Lernerinnerungen einrichten
+- Inhalte übersichtlich organisieren
+
+## Datenschutz
+
+Deine Lerninhalte bleiben lokal auf deinem Gerät gespeichert.
+
+RivUp benötigt kein Benutzerkonto und sammelt keine persönlichen Daten.
+
+## Support
+
+Bei Fragen und Problemen: 
 
 ...
+
+## Copyright
 
 © 2026 Toni Angolini
