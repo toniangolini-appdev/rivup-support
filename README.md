@@ -18,16 +18,12 @@ Egal ob Schule, Studium, Ausbildung oder persönliche Weiterbildung – RivUp hi
 
 ## Datenschutz
 
-Deine Lerninhalte bleiben lokal auf deinem Gerät gespeichert.
+RivUp respektiert deine Privatsphäre.
 
-RivUp benötigt kein Benutzerkonto und sammelt keine persönlichen Daten.
+Die App sammelt keine personenbezogenen Daten.
 
-## Support
+Es werden keine Daten an Server oder Dritte übertragen.
 
-Bei Fragen und Problemen: 
-
-...
-
-## Copyright
+Alle erstellten Lerninhalte, Fragen, Antworten und Bilder bleiben lokal auf deinem Gerät gespeichert.
 
 © 2026 Toni Angolini
